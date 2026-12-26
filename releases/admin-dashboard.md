@@ -1,5 +1,10 @@
 # Admin Dashboard Release Notes
 
+## v1.6.0 — 2026-12-26
+- Update CI action to only fail on high and critical vulnerabilities (791f52d)
+- Update dependencies to resolve vulnerabilities (9b93a90)
+- Add a new page for managing content deep links, update show and movie pages to include streaming link information (b4476c7)
+
 ## v1.5.1 — 2026-08-10
 - Update the account activity page to not link to deleted accounts (1eb8c1c)
 
