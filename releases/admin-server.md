@@ -1,5 +1,11 @@
 # Admin Server Release Notes
 
+## v1.6.0 — 2026-12-26
+- v1.6.0 (d9c20fd)
+- Update the CI action to not fail on low or moderate vulnerabilities (31f1954)
+- Update dependencies to resolve vulnerabilities (1bf6517)
+- Add routes and controllers for managing streaming service content links (a435aa5)
+
 ## v1.5.0 — 2026-08-03
 - Update the jobs controller to include the new forYouRecommendations job (4a64ce7)
 

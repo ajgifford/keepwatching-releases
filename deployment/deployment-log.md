@@ -213,3 +213,4 @@ tied to any individual historical deploy above):
 | 2026-07-29 06:53 PM | v1.4.0 | v1.4.0 | 3ed06f1f944b79f78e71f036d94b62e149be179c | 2026-07-29 | main | ajgifford | deploy | 0.23.0 | 0.32.0 |  |
 | 2026-07-29 09:00 PM | v1.4.1 | v1.4.1 | bf6696ea6fd7a82946540e042a8ae7a2619b3e13 | 2026-07-29 | main | ajgifford | deploy | 0.24.0 | 0.32.1 |  |
 | 2026-08-03 08:46 PM | v1.5.0 | v1.5.0 | 4a64ce7b366f3ed7ba055d043c2c283b304e629c | 2026-08-03 | main | ajgifford | deploy | 0.26.0 | 0.34.0 |  |
+| 2026-12-26 01:25 PM | v1.6.0 | v1.6.0 | d9c20fd105fa3fb26525555d4b302f96b929eb51 | 2026-12-26 | main | ajgifford | deploy | 0.29.0 | 0.37.0 |  |
