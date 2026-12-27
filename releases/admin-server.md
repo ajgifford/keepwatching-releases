@@ -1,5 +1,8 @@
 # Admin Server Release Notes
 
+## v1.6.1 — 2026-12-26
+- Update to 0.37.1 of keepwatching-common-server to resolve issue with db queries for deep link content, update ordering for error handling (ae2f8c7)
+
 ## v1.6.0 — 2026-12-26
 - v1.6.0 (d9c20fd)
 - Update the CI action to not fail on low or moderate vulnerabilities (31f1954)
