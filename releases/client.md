@@ -1,5 +1,9 @@
 # Client Release Notes
 
+## v1.7.1 — 2026-12-27
+- Update the vite config for proper version handling (5c5fc1d)
+- Update the filter for when a show is added to the 'Rate Shows' button on the home page (3071194)
+
 ## v1.7.0 — 2026-12-26
 - Update the CI action to only fail on high and critical vulnerabilities (c5fc4e2)
 - Resolve security vulnerabilities (bb3fba7)
