@@ -1,5 +1,11 @@
 # API Server Release Notes
 
+## v1.8.0 — 2026-12-26
+- Update the error handling setup to ensure proper pass through (d42118f)
+- Update the CI action to only fail on high and critical vulnerabilities (1162be2)
+- Resolve security vulnerabilities (2c871cd)
+- Update dependencies to incorporate streaming links for shows and movies (0c953bf)
+
 ## v1.7.0 — 2026-08-13
 - Update dependencies to incorporate streaming service preferences (5cee3c8)
 
