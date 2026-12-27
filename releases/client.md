@@ -1,5 +1,10 @@
 # Client Release Notes
 
+## v1.7.0 — 2026-12-26
+- Update the CI action to only fail on high and critical vulnerabilities (c5fc4e2)
+- Resolve security vulnerabilities (bb3fba7)
+- Add direct links to streaming content from the content detail pages (a5be345)
+
 ## v1.6.1 — 2026-08-14
 - Correct the appearance of a page reload when marking a show as watched from the home page (61ac0db)
 
