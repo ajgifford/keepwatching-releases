@@ -1,5 +1,8 @@
 # API Server Release Notes
 
+## v1.8.1 — 2026-12-27
+- Add proper socket account verification logic (0625a71)
+
 ## v1.8.0 — 2026-12-26
 - Update the error handling setup to ensure proper pass through (d42118f)
 - Update the CI action to only fail on high and critical vulnerabilities (1162be2)

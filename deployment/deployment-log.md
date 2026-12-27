@@ -175,6 +175,7 @@ tied to any individual historical deploy above):
 | 2026-08-09 04:29 PM | v1.6.0 | v1.6.0 | 09d2164ee7aedd8208f1f50612e67517c116fb68 | 2026-08-09 | main | ajgifford | deploy | 0.27.0 | 0.35.0 |  |
 | 2026-08-13 04:31 PM | v1.7.0 | v1.7.0 | 5cee3c8d70cf72355b1b8c952c373a7651da6383 | 2026-08-13 | main | ajgifford | deploy | 0.28.0 | 0.36.0 |  |
 | 2026-12-26 07:39 PM | v1.8.0 | v1.8.0 | d42118f1f15e5d508c17b99bb7d53c37261642c6 | 2026-12-26 | main | ajgifford | deploy | 0.29.0 | 0.37.1 |  |
+| 2026-12-27 01:02 PM | v1.8.1 | v1.8.1 | 0625a71bbd273ff2c1e55dbd80e6763199ed05bf | 2026-12-27 | main | ajgifford | deploy | 0.29.0 | 0.37.1 |  |
 
 ## Admin Server
 
